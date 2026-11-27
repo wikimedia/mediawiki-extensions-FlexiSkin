@@ -371,14 +371,14 @@ flexiskin.ui.Configurator.prototype.makeToolbar = function () {
 				title: mw.msg( 'flexiskin-ui-configurator-button-preview-label' )
 			} ),
 			new OOJSPlus.ui.toolbar.tool.ToolbarTool( {
-				name: 'reset',
+				name: 'disable',
 				flags: [ 'destructive' ],
-				title: mw.msg( 'flexiskin-ui-configurator-button-reset-label' )
+				title: mw.msg( 'flexiskin-ui-configurator-button-disable-label' )
 			} ),
 			new OOJSPlus.ui.toolbar.tool.ToolbarTool( {
-				name: 'delete',
+				name: 'reset',
 				flags: [ 'destructive', 'primary' ],
-				title: mw.msg( 'flexiskin-ui-configurator-button-disable-label' )
+				title: mw.msg( 'flexiskin-ui-configurator-button-reset-label' )
 			} ),
 			new OOJSPlus.ui.toolbar.tool.ToolbarTool( {
 				name: 'save',
@@ -393,6 +393,13 @@ flexiskin.ui.Configurator.prototype.makeToolbar = function () {
 	} );
 	this.toolbar.setup();
 	this.toolbar.initialize();
+
+	this.toolbar.setAbilities( {
+		preview: true,
+		disable: this.active,
+		reset: this.active,
+		save: true
+	} );
 };
 
 flexiskin.ui.Configurator.prototype.onAction = function ( action ) {
@@ -402,7 +409,7 @@ flexiskin.ui.Configurator.prototype.onAction = function ( action ) {
 	if ( action === 'save' ) {
 		this.doSave();
 	}
-	if ( action === 'delete' ) {
+	if ( action === 'disable' ) {
 		this.doDisable();
 	}
 	if ( action === 'reset' ) {

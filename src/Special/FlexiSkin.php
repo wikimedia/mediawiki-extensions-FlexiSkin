@@ -59,6 +59,10 @@ class FlexiSkin extends SpecialPage {
 			$usedSkin = $activeSkin;
 			$inherited = true;
 		}
+		if ( ( $localSkin->getId() && !$localSkin->isActive() ) && $activeSkin?->getId() !== $localSkin->getId() ) {
+			// Local skin exists, but its not active, and another one is active (inherited)
+			$inherited = true;
+		}
 		$config = $usedSkin->getConfig();
 
 		foreach ( $this->flexiSkinManager->getPlugins() as $plugin ) {
