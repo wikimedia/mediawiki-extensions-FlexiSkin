@@ -73,7 +73,6 @@
 		"flexiskin-activation": "MediaWiki\\Extension\\FlexiSkin\\Api\\Activation",
 		"flexiskin-save": "MediaWiki\\Extension\\FlexiSkin\\Api\\Save",
 		"flexiskin-preview": "MediaWiki\\Extension\\FlexiSkin\\Api\\Preview",
-		"flexiskin-delete": "MediaWiki\\Extension\\FlexiSkin\\Api\\Delete",
 		"flexiskin-reset": "MediaWiki\\Extension\\FlexiSkin\\Api\\Reset"
 	},
 	"ResourceModules": {

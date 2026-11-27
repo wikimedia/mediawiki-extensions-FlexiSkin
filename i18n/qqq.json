@@ -21,7 +21,6 @@
 	"apihelp-flexiskin-save-summary": "{{doc-apihelp-summary|flexiskin-save}}",
 	"apihelp-flexiskin-preview-summary": "{{doc-apihelp-summary|flexiskin-preview}}",
 	"apihelp-flexiskin-new-summary": "{{doc-apihelp-summary|flexiskin-new}}",
-	"apihelp-flexiskin-delete-summary": "{{doc-apihelp-summary|flexiskin-delete}}",
 	"apihelp-flexiskin-restore-summary": "{{doc-apihelp-summary|flexiskin-restore}}",
 	"apihelp-flexiskin-preview-param-config": "{{doc-apihelp-param|flexiskin-preview|config}}",
 	"apihelp-flexiskin-save-param-config": "{{doc-apihelp-param|flexiskin-save|config}}",
