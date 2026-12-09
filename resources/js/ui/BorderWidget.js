@@ -4,6 +4,7 @@ flexiskin.ui.widget.BorderWidget = function ( cfg ) {
 	this.currentColorWidget = cfg.currentColor || false;
 
 	this.widthWidget = new OO.ui.DropdownInputWidget( {
+		$overlay: true,
 		options: [
 			{ data: '1px' },
 			{ data: '2px' },
@@ -13,6 +14,7 @@ flexiskin.ui.widget.BorderWidget = function ( cfg ) {
 		]
 	} );
 	this.typeWidget = new OO.ui.DropdownInputWidget( {
+		$overlay: true,
 		options: [
 			{ data: 'solid', label: mw.message( 'flexiskin-ui-widget-border-solid' ).text() },
 			{ data: 'dashed', label: mw.message( 'flexiskin-ui-widget-border-dashed' ).text() },
